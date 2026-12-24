@@ -4,6 +4,14 @@ A small Windows company network that I built on my laptop with VirtualBox. I use
 
 It has a domain controller, a Windows 11 PC joined to the domain, and staff accounts in four departments. The names and accounts are all made up.
 
+## What it's for
+
+- **Support:** handle the kind of requests staff send to a help desk, like password resets and new starters
+- **Break and fix:** break things on purpose, work out what went wrong, and fix it
+- **Attack and defend:** later on, attack my own domain, find the attack in the logs, then close the gap and test again
+
+I only attack my own VMs, on their own private network.
+
 ## The lab
 
 | VM | System | IP | What it does | Status |
@@ -34,7 +42,8 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [ ] Account lockout policy
 - [ ] Shared folders for each department
 - [ ] Help desk ticketing system
-- [ ] Wazuh SIEM, then attack my own lab and investigate the alerts
+- [ ] Wazuh SIEM
+- [ ] Attack my own lab, investigate the alerts and fix what let it in
 
 ## Write-ups
 
