@@ -1,6 +1,6 @@
 # Active Directory Home Lab
 
-A small Windows company network that I built on my laptop with VirtualBox. I use it to practicee IT support work and later on blue team work.
+A small Windows company network that I built on my laptop with VirtualBox. I use it for IT support practice and later on blue team work.
 
 It has a domain controller, a Windows 11 PC joined to the domain, and staff accounts in four departments. The names and accounts are all made up.
 
