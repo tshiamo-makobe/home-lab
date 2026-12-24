@@ -1,0 +1,46 @@
+# Active Directory Home Lab
+
+A small Windows company network that I built on my laptop with VirtualBox. I use it to practise IT support work and, later on, blue team work.
+
+It has a domain controller, a Windows 11 PC joined to the domain, and staff accounts in four departments. The names and accounts are all made up.
+
+## The lab
+
+| VM | System | IP | What it does | Status |
+|---|---|---|---|---|
+| DC01 | Windows Server 2025 | 10.10.10.10 | Domain controller, DNS and DHCP | Running |
+| CLIENT01 | Windows 11 Enterprise | 10.10.10.100 (from DHCP) | A staff PC joined to the domain | Running |
+| WAZUH01 | Ubuntu Server | 10.10.10.30 | Wazuh SIEM to collect logs and raise alerts | Planned |
+
+Domain: `lab.local`. All the VMs share one private VirtualBox network, 10.10.10.0/24.
+
+## Departments
+
+| Department (OU) | Group |
+|---|---|
+| HR | HR-Staff |
+| IT | IT-Staff |
+| Sales | Sales-Staff |
+| Finance | Finance-Staff |
+
+Each person sits in their department's OU and group. Access goes to the group, not to each person, so a new starter only has to be added to one group.
+
+## Progress
+
+- [x] Domain controller with DNS and DHCP
+- [x] Windows 11 PC joined to the domain
+- [x] Departments, users and groups
+- [x] Audit logging with Group Policy
+- [ ] Account lockout policy
+- [ ] Shared folders for each department
+- [ ] Help desk ticketing system
+- [ ] Wazuh SIEM, then attack my own lab and investigate the alerts
+
+## Write-ups
+
+- [How I set it up](setup/README.md), with the problems I ran into
+- [Audit logging](audit-logging/README.md)
+
+## Tools
+
+VirtualBox, Windows Server 2025, Windows 11, Active Directory, DNS, DHCP, Group Policy, PowerShell
