@@ -39,7 +39,7 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [x] Windows 11 PC joined to the domain
 - [x] Departments, users and groups
 - [x] Audit logging with Group Policy
-- [ ] Account lockout policy
+- [x] Account lockout policy
 - [ ] Shared folders for each department
 - [ ] Help desk ticketing system
 - [ ] Wazuh SIEM
