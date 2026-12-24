@@ -50,6 +50,10 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [How I set it up](setup/README.md), with the problems I ran into
 - [Audit logging](audit-logging/README.md)
 
+## Tickets
+
+- [001: Account locked out](tickets/001-account-lockout.md)
+
 ## Tools
 
 VirtualBox, Windows Server 2025, Windows 11, Active Directory, DNS, DHCP, Group Policy, PowerShell
