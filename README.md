@@ -23,6 +23,15 @@ I only attack my own VMs, on their own private network.
 
 Domain: `lab.local`. All the VMs share one private VirtualBox network, 10.10.10.0/24.
 
+```mermaid
+flowchart TB
+    NET["Internet"] --- GW["VirtualBox NAT network<br/>10.10.10.0/24, gateway 10.10.10.1"]
+    GW --- DC["DC01, 10.10.10.10<br/>Windows Server 2025<br/>Active Directory, DNS, DHCP"]
+    GW --- PC["CLIENT01, 10.10.10.100<br/>Windows 11, joined to lab.local"]
+    GW --- HD["HELPDESK01, 10.10.10.20<br/>Ubuntu Server, osTicket"]
+    GW -.- WZ["WAZUH01, 10.10.10.30<br/>planned"]
+```
+
 ## Departments
 
 | Department (OU) | Group |
