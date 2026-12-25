@@ -55,9 +55,15 @@ Each person sits in their department's OU and group. Access goes to the group, n
 
 ## Tickets
 
-A PowerShell script breaks something at random and logs a ticket for it, then I find the problem and fix it. [How the tickets work](tickets/README.md)
+I set up an API key in osTicket and then deployed a PowerShell script on DC01 to mimic a real workplace help desk.
 
-- [001: Account locked out](tickets/001-account-lockout.md)
+The script's job is to break things, and mine is to fix them. It picks a problem at random, causes it for real in Active Directory, and logs a ticket in osTicket as the user. I don't know what the problem is until I open the ticket and look into it.
+
+The staff are made up, so when a ticket says I phoned or logged in as someone, I was playing that person.
+
+| Ticket | Problem | Caused by |
+|---|---|---|
+| [001](tickets/001-account-lockout.md) | Account locked out | Me |
 
 ## Tools
 

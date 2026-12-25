@@ -46,4 +46,4 @@ There is no mail server in the lab, so osTicket can't send real emails.
 
 ## Next
 - Add help topics, so tickets are sorted by the type of problem
-- Run the [ticket script](../tickets/README.md) on a schedule, so tickets come in by themselves
+- Run the [ticket script](../README.md#tickets) on a schedule, so tickets come in by themselves
