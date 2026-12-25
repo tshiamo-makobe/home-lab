@@ -2,7 +2,7 @@
 
 A small Windows company network that I built on my laptop with VirtualBox. I use it for IT support practice and later on blue team work.
 
-It has a domain controller, a Windows 11 PC joined to the domain, and staff accounts in four departments. The names and accounts are all made up.
+It has a domain controller, a Windows 11 PC joined to the domain, a help desk ticketing system on a Linux server, and staff accounts in four departments. The names and accounts are all made up.
 
 ## What it's for
 
@@ -18,6 +18,7 @@ I only attack my own VMs, on their own private network.
 |---|---|---|---|---|
 | DC01 | Windows Server 2025 | 10.10.10.10 | Domain controller, DNS and DHCP | Running |
 | CLIENT01 | Windows 11 Enterprise | 10.10.10.100 (from DHCP) | A staff PC joined to the domain | Running |
+| HELPDESK01 | Ubuntu Server 24.04 | 10.10.10.20 | Help desk ticketing system (osTicket) | Running |
 | WAZUH01 | Ubuntu Server | 10.10.10.30 | Wazuh SIEM to collect logs and raise alerts | Planned |
 
 Domain: `lab.local`. All the VMs share one private VirtualBox network, 10.10.10.0/24.
@@ -41,7 +42,8 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [x] Audit logging with Group Policy
 - [x] Account lockout policy
 - [ ] Shared folders for each department
-- [ ] Help desk ticketing system
+- [x] Help desk ticketing system (osTicket)
+- [ ] PowerShell script that breaks something at random and logs a ticket for it
 - [ ] Wazuh SIEM
 - [ ] Attack my own lab, investigate the alerts and fix what let it in
 
@@ -49,6 +51,7 @@ Each person sits in their department's OU and group. Access goes to the group, n
 
 - [How I set it up](setup/README.md), with the problems I ran into
 - [Audit logging](audit-logging/README.md)
+- [Help desk ticketing system](help-desk/README.md)
 
 ## Tickets
 
@@ -56,4 +59,4 @@ Each person sits in their department's OU and group. Access goes to the group, n
 
 ## Tools
 
-VirtualBox, Windows Server 2025, Windows 11, Active Directory, DNS, DHCP, Group Policy, PowerShell
+VirtualBox, Windows Server 2025, Windows 11, Active Directory, DNS, DHCP, Group Policy, PowerShell, Ubuntu Server, Apache, MariaDB, osTicket

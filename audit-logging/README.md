@@ -10,11 +10,12 @@ I made a new Group Policy Object called `Lab Audit Policy` and linked it to the 
 |---|---|---|
 | Logon | 4624, 4625 | A login that worked, a login that failed |
 | Credential Validation | 4776 | An NTLM password check |
+| Kerberos Authentication Service | 4768, 4771 | A Kerberos login on the domain, a failed one |
 | User Account Management | 4720, 4724, 4740 | Account created, password reset, account locked out |
 | Security Group Management | 4728, 4732 | Someone added to a group |
 
 ## How I checked it
-I ran `gpupdate /force` on DC01, then `auditpol /get /category:*`. All four settings showed **Success and Failure**.
+I ran `gpupdate /force` on DC01, then `auditpol /get /category:*`. All five settings showed **Success and Failure**.
 
 ## Which machine logs what
 - A failed login at CLIENT01 is written as 4625 **on CLIENT01**, because that is where the login was tried.
@@ -22,8 +23,17 @@ I ran `gpupdate /force` on DC01, then `auditpol /get /category:*`. All four sett
 
 To investigate a failed login I need the logs from both machines.
 
+## Account lockout policy
+A new domain never locks accounts by default, so I set this in the Default Domain Policy and checked it with `net accounts`:
+
+| Setting | Value |
+|---|---|
+| Wrong passwords before lockout | 5 |
+| How long the account stays locked | 10 minutes |
+| Counter resets after | 10 minutes |
+
+I then locked out a test user and found event 4740 on DC01. The write-up is in [ticket 001](../tickets/001-account-lockout.md).
+
 ## Still to do
-- Turn on Kerberos Authentication Service auditing, so that DC01 records 4771
-- Check that CLIENT01 has picked up the policy
-- Set an account lockout policy, because a new domain never locks accounts by default
-- Make a failed login on purpose and find it in the logs
+- Check that CLIENT01 has picked up the audit policy
+- Find the failed logins themselves: 4625 on CLIENT01 and 4771 on DC01
