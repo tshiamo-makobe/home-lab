@@ -6,7 +6,7 @@ James Brown from Sales logged a ticket to say he got a message about his account
 ![The ticket in osTicket](../screenshots/003/01-ticket.png)
 
 ## How I confirmed it
-I opened his account in Active Directory Users and Computers. The account was still there, but it had expired at the end of 23 December 2026.
+I opened his account in Active Directory Users and Computers. The account was still there, but it had expired. The Account tab said "End of: Wednesday, 23 December 2026".
 
 ![The account had expired](../screenshots/003/02-account-expired.png)
 
