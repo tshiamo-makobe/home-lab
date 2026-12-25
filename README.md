@@ -64,6 +64,7 @@ The staff are made up, so when a ticket says I phoned or logged in as someone, I
 | Ticket | Problem | Caused by |
 |---|---|---|
 | [001](tickets/001-account-lockout.md) | Account locked out | Me |
+| [002](tickets/002-forgotten-password.md) | Forgotten password | Script |
 
 ## Tools
 
