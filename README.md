@@ -43,7 +43,7 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [x] Account lockout policy
 - [ ] Shared folders for each department
 - [x] Help desk ticketing system (osTicket)
-- [ ] PowerShell script that breaks something at random and logs a ticket for it
+- [x] PowerShell script that breaks something at random and logs a ticket for it
 - [ ] Wazuh SIEM
 - [ ] Attack my own lab, investigate the alerts and fix what let it in
 
@@ -54,6 +54,8 @@ Each person sits in their department's OU and group. Access goes to the group, n
 - [Help desk ticketing system](help-desk/README.md)
 
 ## Tickets
+
+A PowerShell script breaks something at random and logs a ticket for it, then I find the problem and fix it. [How the tickets work](tickets/README.md)
 
 - [001: Account locked out](tickets/001-account-lockout.md)
 

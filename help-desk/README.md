@@ -46,4 +46,4 @@ There is no mail server in the lab, so osTicket can't send real emails.
 
 ## Next
 - Add help topics, so tickets are sorted by the type of problem
-- Write a PowerShell script on DC01 that causes a random problem and logs a ticket for it, without telling me what it broke
+- Run the [ticket script](../tickets/README.md) on a schedule, so tickets come in by themselves
