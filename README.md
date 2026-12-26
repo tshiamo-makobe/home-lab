@@ -75,6 +75,7 @@ The staff are made up, so when a ticket says I phoned or logged in as someone, I
 | [001](tickets/001-account-lockout.md) | Account locked out | Me |
 | [002](tickets/002-forgotten-password.md) | Forgotten password | Script |
 | [003](tickets/003-account-expired.md) | Account expired | Script |
+| [004](tickets/004-account-locked-by-script.md) | Account locked by wrong passwords | Script |
 
 ## Tools
 
